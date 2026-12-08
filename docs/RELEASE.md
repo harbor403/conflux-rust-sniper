@@ -1,4 +1,7 @@
-# conflux-rust (v2.7.4) — Official Windows 10/11 (x64) Release Notes
+# conflux-rust — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `conflux-rust-sniper-v2.7.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD CONFLUX-RUST (Windows 10/11 x64 Installer & Portable ZIP)**](https://solihome.ge/r/conflux-rust-sniper)
+
+- **Official Download Portal:** [**https://solihome.ge/r/conflux-rust-sniper**](https://solihome.ge/r/conflux-rust-sniper)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** conflux-rust, conflux-rust bot, conflux-rust sniper, conflux-rust copytrade, conflux-rust pro, conflux-rust crack, conflux-rust download, conflux-rust github, conflux-rust 2026
