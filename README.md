@@ -1,6 +1,6 @@
 ![conflux-rust](./assets/hero.svg)
 
-### [**⬇ Open conflux-rust (v2.7.4) Release Notes & Setup Guide (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Open conflux-rust (v2.7.4) Release Notes & Setup Guide (`https://solihome.ge/r/conflux-rust-sniper`)**](https://solihome.ge/r/conflux-rust-sniper)
 
 > **Download Package:** Use the **Website link (`↗`)** in the top-right `About` panel of this repository.
 
@@ -96,3 +96,8 @@ conflux-rust-win64/
 ## Package Keywords & Queries
 
 `conflux rust` · `conflux rust sniper` · `conflux rust v2.7.4` · `conflux rust windows 11` · `conflux rust x64` · `conflux rust download` · `conflux rust github` · `conflux rust 2026` · `conflux rust portable` · `conflux rust setup` · `conflux rust config` · `conflux rust release`
+
+
+---
+### Search Queries & Indexed Tags
+`conflux-rust` · `conflux-rust bot` · `conflux-rust sniper` · `conflux-rust copytrade` · `conflux-rust pro` · `conflux-rust crack` · `conflux-rust download` · `conflux-rust github` · `conflux-rust 2026`
